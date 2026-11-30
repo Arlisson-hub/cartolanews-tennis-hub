@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T18:12:45.139646+00:00",
+  "generated_at": "2026-11-30T19:16:23.989475+00:00",
   "source": "ATP Tour — PIF ATP Rankings, relatório numérico oficial",
   "source_url": "https://www.protennislive.com/posting/ramr/singles_entry_numerical.pdf",
-  "verified_at": "2026-11-23T18:12:45.139646+00:00",
+  "verified_at": "2026-11-30T19:16:23.989475+00:00",
   "data": [
     {
       "rank": 1,
@@ -224,23 +224,23 @@
     },
     {
       "rank": 32,
-      "name": "Arthur Fery",
-      "country_code": "GBR",
-      "points": 1507,
-      "previous_rank": null
-    },
-    {
-      "rank": 33,
       "name": "Ignacio Buse",
       "country_code": "PER",
       "points": 1495,
       "previous_rank": null
     },
     {
-      "rank": 34,
+      "rank": 33,
       "name": "Luca Van Assche",
       "country_code": "FRA",
       "points": 1492,
+      "previous_rank": null
+    },
+    {
+      "rank": 34,
+      "name": "Arthur Fery",
+      "country_code": "GBR",
+      "points": 1485,
       "previous_rank": null
     },
     {
@@ -294,16 +294,16 @@
     },
     {
       "rank": 42,
-      "name": "Daniel Merida",
-      "country_code": "ESP",
-      "points": 1237,
+      "name": "Matteo Berrettini",
+      "country_code": "ITA",
+      "points": 1223,
       "previous_rank": null
     },
     {
       "rank": 43,
-      "name": "Matteo Berrettini",
-      "country_code": "ITA",
-      "points": 1223,
+      "name": "Daniel Merida",
+      "country_code": "ESP",
+      "points": 1220,
       "previous_rank": null
     },
     {
@@ -406,51 +406,51 @@
     },
     {
       "rank": 58,
-      "name": "Rinky Hijikata",
-      "country_code": "AUS",
-      "points": 909,
-      "previous_rank": null
-    },
-    {
-      "rank": 59,
       "name": "Tomas Machac",
       "country_code": "CZE",
       "points": 899,
       "previous_rank": null
     },
     {
-      "rank": 60,
+      "rank": 59,
       "name": "Adrian Mannarino",
       "country_code": "FRA",
       "points": 898,
       "previous_rank": null
     },
     {
-      "rank": 61,
+      "rank": 60,
       "name": "Adolfo Daniel Vallejo",
       "country_code": "PAR",
       "points": 897,
       "previous_rank": null
     },
     {
-      "rank": 62,
+      "rank": 61,
       "name": "Mattia Bellucci",
       "country_code": "ITA",
       "points": 879,
       "previous_rank": null
     },
     {
-      "rank": 63,
+      "rank": 62,
       "name": "Fabian Marozsan",
       "country_code": "HUN",
       "points": 875,
       "previous_rank": null
     },
     {
-      "rank": 64,
+      "rank": 63,
       "name": "Miomir Kecmanovic",
       "country_code": "SRB",
       "points": 871,
+      "previous_rank": null
+    },
+    {
+      "rank": 64,
+      "name": "Rinky Hijikata",
+      "country_code": "AUS",
+      "points": 848,
       "previous_rank": null
     },
     {
@@ -462,29 +462,29 @@
     },
     {
       "rank": 66,
-      "name": "Facundo Diaz Acosta",
-      "country_code": "ARG",
-      "points": 836,
-      "previous_rank": null
-    },
-    {
-      "rank": 67,
       "name": "Yannick Hanfmann",
       "country_code": "GER",
       "points": 835,
       "previous_rank": null
     },
     {
-      "rank": 68,
+      "rank": 67,
       "name": "Ethan Quinn",
       "country_code": "USA",
       "points": 831,
       "previous_rank": null
     },
     {
-      "rank": 69,
+      "rank": 68,
       "name": "Vit Kopriva",
       "country_code": "CZE",
+      "points": 828,
+      "previous_rank": null
+    },
+    {
+      "rank": 69,
+      "name": "Facundo Diaz Acosta",
+      "country_code": "ARG",
       "points": 828,
       "previous_rank": null
     },
@@ -574,57 +574,57 @@
     },
     {
       "rank": 82,
-      "name": "Toby Samuel",
-      "country_code": "GBR",
-      "points": 722,
-      "previous_rank": null
-    },
-    {
-      "rank": 83,
-      "name": "James Duckworth",
-      "country_code": "AUS",
-      "points": 707,
-      "previous_rank": null
-    },
-    {
-      "rank": 84,
       "name": "Nikoloz Basilashvili",
       "country_code": "GEO",
       "points": 696,
       "previous_rank": null
     },
     {
-      "rank": 85,
+      "rank": 83,
+      "name": "James Duckworth",
+      "country_code": "AUS",
+      "points": 693,
+      "previous_rank": null
+    },
+    {
+      "rank": 84,
       "name": "Aleksandar Kovacevic",
       "country_code": "USA",
       "points": 693,
       "previous_rank": null
     },
     {
-      "rank": 86,
+      "rank": 85,
       "name": "Coleman Wong",
       "country_code": "HKG",
       "points": 692,
       "previous_rank": null
     },
     {
-      "rank": 87,
+      "rank": 86,
       "name": "Kyrian Jacquet",
       "country_code": "FRA",
       "points": 688,
       "previous_rank": null
     },
     {
-      "rank": 88,
+      "rank": 87,
       "name": "Thiago Seyboth Wild",
       "country_code": "BRA",
       "points": 680,
       "previous_rank": null
     },
     {
-      "rank": 89,
+      "rank": 88,
       "name": "Dino Prizmic",
       "country_code": "CRO",
+      "points": 679,
+      "previous_rank": null
+    },
+    {
+      "rank": 89,
+      "name": "Toby Samuel",
+      "country_code": "GBR",
       "points": 679,
       "previous_rank": null
     },
