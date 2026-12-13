@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T19:38:41.686042+00:00",
+  "generated_at": "2026-12-13T21:40:44.025413+00:00",
   "source": "WTA Tennis — Official Rankings (wtatennis.com)",
   "source_url": "https://www.wtatennis.com/rankings/singles",
-  "verified_at": "2026-12-07T19:38:41.686042+00:00",
+  "verified_at": "2026-12-13T21:40:44.025413+00:00",
   "data": [
     {
       "rank": 1,
@@ -351,59 +351,59 @@
     },
     {
       "rank": 44,
-      "name": "Cristina Bucsa",
-      "country_code": "ESP",
-      "points": 1176,
-      "previous_rank": null,
-      "tournaments_played": 24
-    },
-    {
-      "rank": 45,
       "name": "Hailey Baptiste",
       "country_code": "USA",
       "points": 1153,
-      "previous_rank": 46,
+      "previous_rank": 45,
       "tournaments_played": 14
     },
     {
-      "rank": 46,
+      "rank": 45,
       "name": "Katerina Siniakova",
       "country_code": "CZE",
       "points": 1143,
-      "previous_rank": 47,
+      "previous_rank": 46,
       "tournaments_played": 20
     },
     {
-      "rank": 47,
+      "rank": 46,
       "name": "Kimberly Birrell",
       "country_code": "AUS",
       "points": 1137,
-      "previous_rank": 48,
+      "previous_rank": 47,
       "tournaments_played": 26
+    },
+    {
+      "rank": 47,
+      "name": "Cristina Bucsa",
+      "country_code": "ESP",
+      "points": 1137,
+      "previous_rank": 44,
+      "tournaments_played": 23
     },
     {
       "rank": 48,
       "name": "Barbora Krejcikova",
       "country_code": "CZE",
       "points": 1133,
-      "previous_rank": 49,
-      "tournaments_played": 20
+      "previous_rank": null,
+      "tournaments_played": 19
     },
     {
       "rank": 49,
       "name": "Katie Boulter",
       "country_code": "GBR",
       "points": 1125,
-      "previous_rank": 50,
+      "previous_rank": null,
       "tournaments_played": 23
     },
     {
       "rank": 50,
-      "name": "Sonay Kartal",
-      "country_code": "GBR",
-      "points": 1124,
-      "previous_rank": 53,
-      "tournaments_played": 12
+      "name": "Magdalena Frech",
+      "country_code": "POL",
+      "points": 1110,
+      "previous_rank": 51,
+      "tournaments_played": 24
     }
   ]
 }
